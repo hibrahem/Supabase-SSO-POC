@@ -1,0 +1,9 @@
+node_modules
+dist
+.env.app-a
+.env.app-b
+.poc-import-user.txt
+.DS_Store
+bulk-import-dry-run.json
+bulk-import-report.json
+.env.migration

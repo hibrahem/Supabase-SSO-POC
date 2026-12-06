@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "app-a", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev:a"], "port": 5173 },
+    { "name": "app-b", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev:b"], "port": 5174 }
+  ]
+}

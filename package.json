@@ -1,0 +1,20 @@
+{
+  "name": "supabase-sso-poc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:a": "vite --mode app-a --port 5173 --strictPort",
+    "dev:b": "vite --mode app-b --port 5174 --strictPort",
+    "register:a": "node --env-file=.env.app-a scripts/register-provider.mjs",
+    "register:b": "node --env-file=.env.app-b scripts/register-provider.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "import:dry-run": "node --env-file=.env.migration scripts/bulk-import-users.mjs --dry-run",
+    "import": "node --env-file=.env.migration scripts/bulk-import-users.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2"
+  },
+  "devDependencies": {
+    "vite": "^6"
+  }
+}
